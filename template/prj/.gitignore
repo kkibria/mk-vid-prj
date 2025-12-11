@@ -1,0 +1,5 @@
+# pre injected: 
+
+.venv/
+dist/
+__pycache__/

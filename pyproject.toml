@@ -1,0 +1,23 @@
+[project]
+name = "mk-vid-prj"
+version = "0.1.0"
+description = "makes a YT video project scaffolding"
+readme = "README.md"
+authors = [
+    { name = "Khan Kibria", email = "khan.kibria@gmail.com" }
+]
+
+requires-python = ">=3.14"
+dependencies = [
+    "prj-gen",
+]
+
+[project.scripts]
+mk-vid-prj = "mk-vid-prj.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.15,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+prj-gen = { git = "https://github.com/kkibria/prj-gen.git" }
